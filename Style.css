@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+/*CSS code only */
+
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f0e7;
+    color: #222;
+}
+
+:root {
+    --red: #b52f43;
+    --black: #171717;
+    --gold: #d8b65e;
+    --cream: #f5f0e7;
+}
+
+/* HEADER */
+
+header {
+    background: var(--black);
+    color: white;
+    padding: 5px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    min-height: 55px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img{
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.logo h1{
+    color: var(--red);
+    font-size: 25px;
+    margin: 0;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+    padding: 10px 5px;
+}
+
+nav a:hover {
+    color: var(--gold);
+    border-bottom: 2px solid var(--gold);
+}
+.order-btn{
+    background: var(--black);
+    padding: 13px 23px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.order-btn:hover{
+    background: var(--red);
+    color: white;
+    transform: translateY(-3px);
+}
+
+.menu {
+    display: none;
+    font-size: 25px;
+    color: white;
+    background: none;
+    border: none;
+}
+
+/* HOME */
+
+.hero {
+    height: 570px;
+    background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.7)),
+    url("https://static.vecteezy.com/system/resources/previews/030/080/392/non_2x/coffee-is-a-great-way-to-start-your-day-ai-generated-free-photo.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--red);
+    color: white;
+    padding: 15px 25px;
+    text-decoration: none;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #8f2032;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    color: var(--red);
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: #777;
+}
+
+/* ABOUT */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.about h2 {
+    color: var(--red);
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.9;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* SERVICES */
+
+.services {
+    background: var(--black);
+    color: white;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: #292929;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 3px solid var(--gold);
+}
+
+.service-card h3 {
+    color: var(--gold);
+    margin: 15px 0;
+}
+
+.service-card p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.service-icon img{
+    width: 100px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* COFFEE AND BAKERY */
+
+.food-section {
+    background: var(--cream);
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #0001;
+    transition: .3s;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+}
+
+.food-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-info {
+    padding: 20px;
+}
+
+.food-info h3 {
+    color: var(--red);
+    margin-bottom: 10px;
+}
+
+.food-info p {
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.price {
+    color: #a64d65;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 10px;
+    display: block;
+}
+
+/* GALLERY */
+
+.gallery {
+    background: white;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* CONTACT */
+
+.contact {
+    background: #eee5d8;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info h3 {
+    color: var(--red);
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 18px 0;
+    line-height: 1.7;
+}
+
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* FOOTER */
+
+footer {
+    background: var(--black);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h2 {
+    color: var(--red);
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #bbb;
+    font-size: 13px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 8px 5%;
+        min-height: 60px;
+        position: sticky;
+    }
+
+    .logo img {
+        width: 38px;
+        height: 38px;
+    }
+
+    .logo h1 {
+        font-size: 23px;
+    }
+
+    /* MENU BUTTON */
+
+    .menu {
+        display: block;
+        cursor: pointer;
+    }
+
+    /* MOBILE NAVIGATION */
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--black);
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 20px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    nav a {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+    }
+
+    nav a.order-btn {
+        display: block;
+        width: fit-content;
+        margin-top: 5px;
+        padding: 12px 25px;
+    }
+
+    /* HOME */
+
+    .hero {
+        height: 500px;
+        padding: 7%;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    /* SECTIONS */
+
+    section {
+        padding: 50px 6%;
+    }
+
+    .about,
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about h2 {
+        font-size: 29px;
+    }
+
+    .about p {
+        font-size: 15px;
+    }
+
+    .service-container,
+    .food-container,
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .service-card {
+        padding: 25px;
+    }
+
+    .food-card img {
+        height: 230px;
+    }
+
+    .gallery-container img {
+        height: 230px;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}
+
+</head>
+<body>
+    
+</body>
+</html>

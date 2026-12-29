@@ -1,0 +1,443 @@
+<!-- HEADER -->
+
+<header>
+<div class="logo">
+        <h1>BEYDAN</h1>
+        
+    </div>
+
+    <button class="menu" onclick="toggleMenu()">☰</button>
+
+    <nav id="navbar">
+        <a href="#Home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact Us</a>
+        <a href="#services" class="order-btn">Order Now</a>
+    </nav>
+
+</header>
+
+
+<!-- HOME -->
+
+<section class="hero" id="Home">
+
+    <div class="hero-content">
+
+        <h1>Welcome to <span>BEYDAN</span></h1>
+
+        <p>
+            Experience the best coffee, delicious cakes
+            and fresh bakery products.
+            Quality, taste and happiness in every moment.
+        </p>
+
+        <a href="#services" class="btn">
+            Explore Our Services
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="about">
+
+        <div>
+
+            <h2>About BEYDAN</h2>
+
+    <p>
+        BEYDAN ma aha oo keliya goob laga cabo coffee.
+        Waa meel deggan oo soo dhoweyn leh, halkaas oo
+        qof kastaa ku nasan karo, kuna raaxaysan karo
+        coffee macaan, isla markaana ku abuuran karo
+        xusuuso qurux badan.
+    </p>
+
+    <p>
+        Haddii aad waqti la qaadanayso asxaabtaada,
+        aad qoyskaaga la wadaagayso waqtiyo gaar ah,
+        ama aad iska nasanayso mashquulka maalintaada,
+        BEYDAN waxay ku siinaysaa jawi raaxo leh
+        oo daqiiqad kasta ka dhigaya mid gaar ah.
+    </p>
+
+    <p>
+        Hadafkayagu waa inaan dadka isu keenno
+        annagoo adeegsanayna coffee tayo leh,
+        cunto macaan iyo jawi diirran oo deggan.
+    </p>
+
+            <a href="#contact" class="btn">
+                Contact Us
+            </a>
+
+        </div>
+
+        <div>
+
+            <img
+            src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=900"
+            alt="BEYDAN Coffee Shop">
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+    <div class="section-title">
+
+        <h2>Our Services</h2>
+
+        <p>Discover our professional services</p>
+
+    </div>
+
+    <div class="service-container">
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                <img src="https://i.pinimg.com/originals/ee/a2/18/eea2188c74dc1732303850fea5dc183b.webp" alt="Coffee">
+            </div>
+
+            <h3>Coffee Services</h3>
+
+            <p>
+                Fresh coffee and different
+                coffee flavors for our customers.
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                <img src="https://thumbs.dreamstime.com/b/luxurious-slice-chocolate-mocha-cake-delights-whipped-cream-mint-truffles-paired-cappuccino-cafe-luxurious-384181004.jpg" alt="Cake">
+            </div>
+
+            <h3>Cake Services</h3>
+
+            <p>
+                Special cakes for birthdays
+                and different celebrations.
+            </p>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                <img src="https://thumbs.dreamstime.com/b/elegant-pastry-display-culinary-bakery-promotions-gourmet-croissant-photography-ideal-blogs-menus-food-magazines-323817552.jpg" alt="Bakery">
+            </div>
+
+            <h3>Bakery Services</h3>
+
+            <p>
+                Fresh bakery products and
+                delicious sweet pastries.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COFFEE AND BAKERY -->
+
+<section class="food-section">
+
+    <div class="section-title">
+
+        <h2>Coffee & Bakery Menu</h2>
+
+        <p>Enjoy our delicious products</p>
+
+    </div>
+
+
+    <div class="food-container">
+
+        <div class="food-card">
+
+            <img
+            src="https://png.pngtree.com/png-vector/20250301/ourmid/pngtree-heart-latte-art-coffee-in-a-white-cup-on-saucer-png-image_15681440.png"
+            alt="Coffee">
+
+            <div class="food-info">
+
+                <h3>Fresh Coffee ☕</h3>
+
+                <p>
+                    Freshly prepared coffee
+                    with amazing taste.
+                </p>
+
+                 <span class="price">price: $3.00</span>
+
+                <span class="price">BEYDAN Special</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=700"
+            alt="Chocolate Cake">
+
+            <div class="food-info">
+
+                <h3>Chocolate Cake 🎂</h3>
+
+                <p>
+                    Delicious chocolate cake
+                    made for special moments.
+                </p>
+
+                   <span class="price">price: $8.00</span>
+
+                <span class="price">BEYDAN Special</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700"
+            alt="Croissant">
+
+            <div class="food-info">
+
+                <h3>Fresh Croissant 🥐</h3>
+
+                <p>
+                    Fresh and tasty bakery
+                    products every day.
+                </p>
+
+                  <span class="price">price: $2.00</span>
+
+                <span class="price">BEYDAN Special</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=700"
+            alt="Donuts">
+
+            <div class="food-info">
+
+                <h3>Donuts 🍩</h3>
+
+                <p>
+                    Sweet and delicious
+                    donuts for everyone.
+                </p>
+
+                  <span class="price">price: $1.50</span>
+
+                <span class="price">BEYDAN Special</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=700"
+            alt="Cupcakes">
+
+            <div class="food-info">
+
+                <h3>Cupcakes 🧁</h3>
+
+                <p>
+                    Beautiful cupcakes
+                    with different flavors.
+                </p>
+
+                   <span class="price">price: $2.00</span>
+
+                <span class="price">BEYDAN Special</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="food-card">
+
+            <img
+            src="https://static.vecteezy.com/system/resources/previews/033/504/860/non_2x/iced-matcha-latte-with-milk-splash-on-black-wooden-background-matcha-bubble-tea-with-milk-and-froth-ai-generated-free-photo.jpg"
+            alt="Drinks">
+
+            <div class="food-info">
+
+                <h3>Soft Drinks 🥮</h3>
+
+                <p>
+                    Enjoy our refreshing
+                    drinks collection.
+                </p>
+
+                   <span class="price">price: $3.00</span>
+
+                <span class="price">BEYDAN Special</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="gallery">
+
+    <div class="section-title">
+
+        <h2>Our Gallery</h2>
+
+        <p>Discover the BEYDAN experience</p>
+
+    </div>
+
+    <div class="gallery-container">
+
+        <img
+        src="https://static.vecteezy.com/system/resources/previews/030/080/392/non_2x/coffee-is-a-great-way-to-start-your-day-ai-generated-free-photo.jpg"
+        alt="Coffee Shop">
+
+        <img
+        src="https://img.freepik.com/premium-photo/photo-very-delicious-donuts-various-flavors_1004538-6979.jpg"
+        alt="Donuts">
+
+        <img
+        src="https://static.vecteezy.com/system/resources/thumbnails/037/806/290/small_2x/ai-generated-delicious-chocolate-milkshake-with-whipped-cream-photo.jpeg"
+        alt="Drinks">
+
+        <img
+        src="https://tse2.mm.bing.net/th/id/OIP.Ejy9FOmT7gltronCiTAtEwHaJQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+        <img
+        src="https://thumbs.dreamstime.com/b/illustration-ai-rugelach-jewish-pastries-illustration-rugelach-delicious-traditional-jewish-pastries-303425361.jpg">
+        <img
+        src="https://tse1.mm.bing.net/th/id/OIP.IYGqIQE_SP8atuUC2olkpgHaHa?r=0&w=1024&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3"
+        alt="Cupcakes">
+
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="section-title">
+
+        <h2>Contact Us</h2>
+
+        <p>We are happy to hear from you</p>
+
+    </div>
+
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h3>Get In Touch</h3>
+
+            <p>📍 Location: Hargeisa, Somaliland</p>
+
+            <p>📧 Email: info@beydan.com</p>
+
+            <p>📞 Phone: +252 63 000 0000</p>
+
+            <p>
+                Thank you for choosing BEYDAN.
+                We look forward to serving you.
+            </p>
+
+        </div>
+
+
+        <form class="contact-form" id="contactForm">
+
+            <input
+            type="text"
+            placeholder="Your Name"
+            required>
+
+            <input
+            type="email"
+            placeholder="Your Email"
+            required>
+
+            <textarea
+            rows="5"
+            placeholder="Your Message"
+            required></textarea>
+
+            <button class="btn" type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>BEYDAN</h2>
+
+    <p>
+        Coffee • Cake • Bakery • Quality
+    </p>
+
+    <br>
+
+    <p>
+        Copyright ©️ 2026 BEYDAN.
+        All Rights Reserved.
+    </p>
+
+</footer>
